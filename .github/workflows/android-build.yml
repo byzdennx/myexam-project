@@ -1,4 +1,4 @@
-name: Build MyExam Student Android
+name: Build MyExam Student
 
 on:
   push:
