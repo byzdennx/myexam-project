@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MyExam Student</string>
+    <string name="screen_access_key_title">Verifikasi Akses Sekolah</string>
+    <string name="screen_login_title">Masuk Peserta Ujian</string>
+    <string name="screen_home_title">Ruang Persiapan</string>
+    <string name="screen_exam_title">Ruang Ujian</string>
+    <string name="screen_result_title">Status Pengumpulan</string>
+    <string name="cd_app_shield">Ikon keamanan MyExam Student</string>
+    <string name="cd_security_status">Status proteksi keamanan ujian</string>
+    <string name="cd_password_toggle">Tampilkan atau sembunyikan kata sandi</string>
+    <string name="cd_exam_timer">Sisa waktu ujian</string>
+    <string name="cd_question_nav">Navigasi daftar soal</string>
+    <string name="cd_violation_warning">Peringatan pelanggaran keamanan</string>
+</resources>
