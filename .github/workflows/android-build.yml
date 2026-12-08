@@ -22,8 +22,12 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      # ====== PERBAIKAN UTAMA: paket eksplisit, hindari 'tools' ======
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools platforms;android-36 build-tools;36.0.0'
+          log-accepted-android-sdk-licenses: true
 
       - name: Setup Gradle & Cache
         uses: gradle/actions/setup-gradle@v4
@@ -56,8 +60,6 @@ jobs:
           if-no-files-found: error
 
       # ===== RELEASE SECTION =====
-      # Trik: secrets dipindah ke env dulu, lalu diakses via env.X di `if:`.
-
       - name: Decode Release Keystore (if configured)
         if: env.ANDROID_KEYSTORE_BASE64 != ''
         env:
